@@ -2,7 +2,11 @@
 
 **All your bookmarks. Every browser. Finally organized.**
 
-![Backmarks](images/library.png)
+
+
+https://github.com/user-attachments/assets/5a57402d-b8fb-423e-91b6-3015c6d58011
+
+
 
 Backmarks brings the bookmarks and history from Chrome, Edge, Firefox, Safari, Brave,
 Opera, Vivaldi and Arc into one organized library on your Mac, and keeps it private.
