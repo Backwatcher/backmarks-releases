@@ -9,7 +9,7 @@
   <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/latest/download/Backmarks-Mac.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
 </p>
 
-https://github.com/user-attachments/assets/5a57402d-b8fb-423e-91b6-3015c6d58011
+https://github.com/user-attachments/assets/9dccfc99-ad00-4008-811a-915bd83e4541
 
 Backmarks brings the bookmarks and browsing history from all your browsers into one library on your Mac. It sorts them into folders for you, lets you organize everything exactly the way you want, and then **sends your organized bookmarks back into your browsers, exactly the way you organized them, with every bookmark's original date kept.**
 
