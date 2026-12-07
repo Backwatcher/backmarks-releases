@@ -1,6 +1,6 @@
 # Backmarks
 
-**All your bookmarks. Every browser. Finally organized.**
+**I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
   <a href="https://github.com/Backwatcher/backmarks-releases/releases/latest/download/Backmarks-Mac.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
@@ -11,7 +11,13 @@
 
 https://github.com/user-attachments/assets/9dccfc99-ad00-4008-811a-915bd83e4541
 
-Backmarks brings the bookmarks and browsing history from all your browsers into one library on your Mac. It sorts them into folders for you, lets you organize everything exactly the way you want, and then **sends your organized bookmarks back into your browsers, exactly the way you organized them, with every bookmark's original date kept.**
+Backmarks brings the bookmarks and browsing history from your browsers into one library on your Mac. It sorts them into folders for you, finds the duplicates, lets you organize everything the way you want, and then **sends your organized bookmarks back to your browsers.**
+
+**Works with Safari, Chrome, Edge and Firefox. Other browsers coming soon.**
+
+**New in 0.29:** real creation dates for Safari bookmarks, updates from inside the app, your number of duplicates and two folders from your oldest bookmarks on the first page, and a new user guide.
+
+I built it for myself. Feedback is welcome.
 
 No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
@@ -19,17 +25,18 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ## What Backmarks does
 
-### 1. Import from every browser
-- Reads your bookmarks **and** your browsing history straight from the browsers on your Mac: **Chrome, Edge, Firefox, Safari, Brave, Opera, Vivaldi and Arc**.
-- Click **Import bookmarks**, tick the browsers you want (one or several at once), click Import.
+### 1. Import from your browsers
+- Reads your bookmarks **and** your browsing history straight from the browsers on your Mac: **Safari, Chrome, Edge and Firefox**. Importing never changes your browsers.
+- Click **Import bookmarks**, tick the browsers you want (one or several at once), click Import. Only the ones you tick come in.
 - Every browser profile is read (Personal, Work...). If two or more profiles have bookmarks, you pick which ones.
 - Chrome keeps two bookmark files (the ones synced to your Google account and the ones only on this Mac): Backmarks reads **both**.
 - Your own folders and subfolders come in exactly as they are, in the same order, empty folders too. Your Bookmarks bar stays your Bookmarks bar.
-- Several browsers: for each browser you choose **merge** into one library, or **keep separate** (its own top folder, e.g. "Edge"). Asked once, remembered, changeable in Settings.
-- Import again any time: only bookmarks that are **new** in the browser come in. What you organized in Backmarks stays where you put it, and what you deleted stays deleted.
-- An **Import finished** box tells you exactly what came in: bookmarks, folders, dupes, history visits.
+- For each browser you choose **merge** into one library, or **keep separate** (its own top folder, e.g. "Edge").
+- Import again any time: **only new** brings in just what's new; **import fresh** also brings back bookmarks you removed from Backmarks. What you organized stays where you put it.
+- An **Import finished** box accounts for every bookmark, browser by browser.
 - Also imports **files**: any browser's bookmarks export (HTML), **Pocket**, **Raindrop** and **Pinboard** exports. Dates, tags and notes are kept.
-- Safari needs Full Disk Access once; Backmarks explains how.
+- **Real creation dates.** Every bookmark keeps the date its browser has for it. For Safari, which shows no dates, Backmarks uses the day the bookmark was added to iCloud. No date anywhere? It says Unknown, never today.
+- Safari needs Full Disk Access: the right settings window opens by itself, and closes by itself when it's on.
 
 ### 2. Sorted for you, automatically
 - Loose bookmarks (the ones not in a folder of yours) are sorted into topic folders: AI & Online Business, Banking & Money, Cars, Education & Learning, Email & Accounts, Entertainment, Food & Recipes, Government & Services, Health & Medical, Home & DIY, Insurance, Jobs & Work, News & Weather, Online Shopping, Photos & Design, Social Media, Software Licenses & Purchases, Tech & Software, Travel & Maps.
@@ -37,7 +44,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - Every folder shows a **folder for each website** in it (Food & Recipes › allrecipes.com).
 - Anything it isn't sure about goes to **Needs review**, grouped by website, so nothing gets filed by guesswork.
 - Adult links are kept out of sight in a locked **Restricted** folder.
-- **Your own folders are never re-sorted.** What you filed stays filed.
+- **Your own folders stay yours.** What you filed stays filed, except links that don't belong in a folder named after one website, and websites you made a rule for.
 
 ### 3. Organize it your way
 - **Drag** any bookmark onto any folder in the left list or onto a folder tile.
@@ -48,21 +55,24 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Add bookmark** by hand: paste a link, optional name.
 - **"Always put this site here"**: after you move a website's links, Backmarks offers to send that website there every time from now on.
 - Your own website rules: e.g. every link from a gardening website into your Garden Club folder.
-- Moves say what really happened: "224 moved to Recipes", or "All 16 are already there. Nothing moved."
+- Moves say what really happened: "12 moved to Recipes", or "All 8 are already there. Nothing moved."
 - **Undo** everything (Cmd+Z, the last 50 changes): moves, deletes, renames, folder drags.
 - **Folders | List** switch in every folder: website tiles, or one long list.
 - Everything saves on its own about a second after each change, and before you quit.
 
-### 4. Send back to your browsers, exactly as you organized it
-- **Send to browsers**: tick one or several browsers.
+### 4. Send back to your browsers, the way you organized it
+- **Send to browsers**: tick one or several browsers, then choose for each: your whole library, or only what came from that browser.
 - First, Backmarks **backs up** that browser's current bookmarks.
-- Then it writes a bookmarks file for that browser with **your folders, your subfolders, your order and every bookmark's original date added**. Your Bookmarks bar goes back to the bar (Chrome, Brave, Opera, Vivaldi, Arc "Bookmarks bar", Edge "Favorites bar", Firefox "Bookmarks Toolbar", Safari "Favorites").
+- Then it writes a bookmarks file made for that browser, with **your folders, your subfolders and every bookmark's original date**, and checks every name, link and date in it.
+- **Dates:** tested in Chrome and Firefox, the original dates are kept. Safari can't keep dates from a file, so Backmarks remembers them for you.
+- Your folders may arrive inside a folder called "Imported"; just drag them out.
 - Dupes and dead links are left out, so your browser ends up clean.
 - Step-by-step guide on screen for each browser: clear the old bookmarks in the browser's bookmark manager (so sync doesn't bring them back), then import the Backmarks file. Buttons to show the file and open the browser.
-- Browsers you kept separate get their own set back; merged ones get the whole organized library.
+- It warns you if the browser has bookmarks Backmarks doesn't have yet.
 
 ### 5. Duplicates
-- A duplicate = the **same name and the same link**. The copy in your own folder (or the bar) stays; extra copies go to **Dupes**, grouped by website.
+- Your number of duplicates shows in big type on the first page.
+- A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking › Spaghetti, the extra goes to Dupes › allrecipes.
 - **Re-check** rescans everything from scratch and tells you what changed.
 - Setting: don't bring in duplicates at all.
 
@@ -77,16 +87,17 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Suggestions**: a small built-in AI learns from how **you** file your bookmarks (websites and words) and suggests a folder for each unsorted link. Accept, Skip, or "Accept the sure ones (90%+)". It keeps learning from every move you make. It runs on your Mac, offline: nothing is sent anywhere.
 
 ### 8. History, kept forever
-- Browsers forget your history after about 90 days. **Backmarks keeps it forever**, from every browser, in one timeline with a browser label on each visit.
+- Chrome forgets your history after about 90 days. **Backmarks keeps it forever**, from every browser, in one timeline with a browser label on each visit.
 - By day (newest or oldest first), or as **website tiles** with visit counts.
 - **Searches**: your Google/Bing searches pulled out of your history.
-- **Visit often**: websites you visit a lot but never bookmarked.
+- **Visit often**: websites you visit a lot but never bookmarked, with an Add bookmark button.
 - **Not visited in 1 year**: bookmarks you never open (once a year of history exists).
 - Tick visits or whole days and delete them from Backmarks (your browser is never changed).
 - Click any bookmark or visit to open it in your default browser.
 
 ### 9. Your Story, On This Day, Favorites
 - **Your Story**: most visited websites, this time last year, most bookmarked websites, top topics, top searches, the hour and weekday you browse most, busiest days, bookmarks added year by year, where your bookmarks begin.
+- **From your oldest bookmarks**: two folders from way back, on the first page.
 - **On This Day**: bookmarks you saved on today's date in earlier years.
 - **Favorites**: right-click any bookmark > Add to Favorites.
 
@@ -111,8 +122,9 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Bookmark health**: one score, with a fix button for every problem (Needs review, dupes, dead links, not opened in a year).
 - **Backups**: made automatically before every import and every Send to browsers (newest 5 kept), plus **Create backup** (one small zip, saved where you choose) and **Restore**.
 - Light, dark or match your Mac.
-- Checks for updates once a day (the only thing it asks the internet for, besides link checks you start).
-- Built-in user guide (Help).
+- **Updates itself:** when there's a new version, Backmarks asks when it opens. Click Update, keep working, then Close and reopen. No internet, no pop-up.
+- **Clear library** to start over (a backup is made first; your browsers aren't touched).
+- Built-in user guide: click the **?**, then Open the user guide.
 
 ---
 
@@ -122,14 +134,16 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 3. First open: macOS may say it can't check the app. Open System Settings > Privacy & Security and click **Open Anyway** (the START HERE FIRST file in the download explains).
 4. Click **Import bookmarks**.
 
+The download also has the user guide and a video. **Already have an older Backmarks?** Download this one by hand once; after that it updates itself.
+
 Works on Macs with Apple chips and Intel chips, macOS 12 or newer. Windows coming soon.
 
 ## Free preview and full version
-- **Free preview**: import and sort your own bookmarks; the newest 50 bookmarks and 50 history visits are shown. Send to browsers needs the full version.
+- **Free preview**: import and sort your own bookmarks. You see your number of duplicates, your newest 50 bookmarks, two whole folders from your oldest bookmarks, and your newest 50 history visits. Send to browsers needs the full version.
 - **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks). Your serial comes by email; paste it in Settings › License › Enter serial and everything unlocks.
 
 ## Private by design
-No account. No cloud. Your bookmarks and history never leave your Mac. Backmarks only goes online to check for updates and to check links when you ask it to.
+No account. No cloud. Your bookmarks and history never leave your Mac. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.
 
 ![Health](images/health.png)
 ![History](images/history.png)
