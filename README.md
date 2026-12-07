@@ -47,7 +47,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **New folder** (lands in A-to-Z place), **New folder inside** a folder, **Rename**, **Delete**, by right-click or Control-click.
 - **Add bookmark** by hand: paste a link, optional name.
 - **"Always put this site here"**: after you move a website's links, Backmarks offers to send that website there every time from now on.
-- Your own website rules: e.g. every eBay link into Shopping list › Ebay, every .gov website into Federal.
+- Your own website rules: e.g. every link from a gardening website into your Garden Club folder.
 - Moves say what really happened: "224 moved to Recipes", or "All 16 are already there. Nothing moved."
 - **Undo** everything (Cmd+Z, the last 50 changes): moves, deletes, renames, folder drags.
 - **Folders | List** switch in every folder: website tiles, or one long list.
