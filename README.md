@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-releases/releases/latest/download/Backmarks-Mac.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/latest/download/Backmarks-Mac.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
 </p>
 
 
@@ -20,7 +20,7 @@ Backmarks brings the bookmarks and browsing history from your browsers into one 
 
 **Works with Safari, Chrome, Edge and Firefox. Other browsers coming soon.**
 
-**New in 0.29:** real creation dates for Safari bookmarks, updates from inside the app, your number of duplicates and two folders from your oldest bookmarks on the first page, and a new user guide.
+**New in 0.30:** Buy now and Enter serial at the top of every page of the free version, and many fixes. **[Version history](CHANGELOG.md)**
 
 I built it for myself. Feedback is welcome.
 
@@ -134,7 +134,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Mac.dmg](https://github.com/Backwatcher/backmarks-releases/releases/latest/download/Backmarks-Mac.dmg)**.
+1. **[Download Backmarks-Mac-0.30.0.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg)**.
 2. Open it and drag Backmarks into Applications.
 3. First open: macOS may say it can't check the app. Open System Settings > Privacy & Security and click **Open Anyway** (the START HERE FIRST file in the download explains).
 4. Click **Import bookmarks**.
@@ -145,7 +145,7 @@ Works on Macs with Apple chips and Intel chips, macOS 12 or newer. Windows comin
 
 ## Free preview and full version
 - **Free preview**: import and sort your own bookmarks. You see your number of duplicates, your newest 50 bookmarks, two whole folders from your oldest bookmarks, and your newest 50 history visits. Send to browsers needs the full version.
-- **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks). Your serial comes by email; paste it in Settings › License › Enter serial and everything unlocks.
+- **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks). Your serial comes by email; click **Enter serial** at the top of the window, paste it, and everything unlocks.
 
 ## Private by design
 No account. No cloud. Your bookmarks and history never leave your Mac. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.
