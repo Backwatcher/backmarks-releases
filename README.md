@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">‚¨áÔ∏è Download Backmarks for Mac</a></b> (free preview) ¬∑ Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> ¬∑ Windows coming soon
 </p>
 
 
@@ -20,7 +20,7 @@ Backmarks brings the bookmarks and browsing history from your browsers into one 
 
 **Works with Safari, Chrome, Edge and Firefox. Other browsers coming soon.**
 
-**New in 0.30:** Buy now and Enter serial at the top of every page of the free version, and many fixes. **[Version history](CHANGELOG.md)**
+**New in 0.31:** three ways to send your bookmarks back, step-by-step help for Chrome and Safari, put a backup back into the browser itself, and many fixes. **[Version history](CHANGELOG.md)**
 
 I built it for myself. Feedback is welcome.
 
@@ -46,9 +46,8 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ### 2. Sorted for you, automatically
 - Loose bookmarks (the ones not in a folder of yours) are sorted into topic folders: AI & Online Business, Banking & Money, Cars, Education & Learning, Email & Accounts, Entertainment, Food & Recipes, Government & Services, Health & Medical, Home & DIY, Insurance, Jobs & Work, News & Weather, Online Shopping, Photos & Design, Social Media, Software Licenses & Purchases, Tech & Software, Travel & Maps.
 - How it decides, in order: your own rules, about 400 well-known websites (subdomains included), the address itself (.gov, .edu, maps, mail...), Google searches judged by their search words, then the words in the name.
-- Every folder shows a **folder for each website** in it (Food & Recipes › allrecipes.com).
+- Every folder shows a **folder for each website** in it (Food & Recipes ‚Ä∫ allrecipes.com).
 - Anything it isn't sure about goes to **Needs review**, grouped by website, so nothing gets filed by guesswork.
-- Adult links are kept out of sight in a locked **Restricted** folder.
 - **Your own folders stay yours.** What you filed stays filed, except links that don't belong in a folder named after one website, and websites you made a rule for.
 
 ### 3. Organize it your way
@@ -67,17 +66,23 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ### 4. Send back to your browsers, the way you organized it
 - **Send to browsers**: tick one or several browsers, then choose for each: your whole library, or only what came from that browser.
+- Then choose how they go back:
+  - **Put them in a Backmarks folder**: one new folder called "Backmarks". Everything already in the browser stays as it is.
+  - **Add only what's missing**: only the bookmarks the browser doesn't have yet.
+  - **Replace everything (cleanest)**: the browser ends up with exactly what you organized.
 - First, Backmarks **backs up** that browser's current bookmarks.
-- Then it writes a bookmarks file made for that browser, with **your folders, your subfolders and every bookmark's original date**, and checks every name, link and date in it.
+- **Your folders, your subfolders and every bookmark's original date** go back. Every name, link and date is checked. Empty folders are sent too (you can turn that off in Settings).
+- **Chrome, Replace everything:** you delete the old bookmarks in Chrome, and Backmarks does the rest: it closes Chrome, puts your bookmarks in (in a folder called "Imported"), opens Chrome again and checks them. One click on **Save in Account** puts them in your Google account.
+- **Safari, Replace everything:** a small panel in the corner of the screen shows one step at a time and moves on by itself. If Safari has never used iCloud on your Mac, Backmarks can do it all for you; your Reading List stays.
+- **Edge and Firefox:** Backmarks makes the file and shows the steps: clear the old bookmarks, then import the file.
 - **Dates:** tested in Chrome and Firefox, the original dates are kept. Safari can't keep dates from a file, so Backmarks remembers them for you.
-- Your folders may arrive inside a folder called "Imported"; just drag them out.
+- **Big libraries:** Google and Apple decide how fast bookmarks reach your account and your other devices. Tens of thousands can take many hours. A Google account holds at most 100,000 bookmarks.
 - Dupes and dead links are left out, so your browser ends up clean.
-- Step-by-step guide on screen for each browser: clear the old bookmarks in the browser's bookmark manager (so sync doesn't bring them back), then import the Backmarks file. Buttons to show the file and open the browser.
-- It warns you if the browser has bookmarks Backmarks doesn't have yet.
+- A **Back** button on every choice window.
 
 ### 5. Duplicates
 - Your number of duplicates shows in big type on the first page.
-- A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking › Spaghetti, the extra goes to Dupes › allrecipes.
+- A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking ‚Ä∫ Spaghetti, the extra goes to Dupes ‚Ä∫ allrecipes.
 - **Re-check** rescans everything from scratch and tells you what changed.
 - Setting: don't bring in duplicates at all.
 
@@ -125,16 +130,16 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ### 13. Bookmark health, backups and the rest
 - **Bookmark health**: one score, with a fix button for every problem (Needs review, dupes, dead links, not opened in a year).
-- **Backups**: made automatically before every import and every Send to browsers (newest 5 kept), plus **Create backup** (one small zip, saved where you choose) and **Restore**.
+- **Backups**: made automatically before every import and every Send to browsers (newest 5 kept), plus **Create backup** (one small zip, saved where you choose) and **Restore in Backmarks**. **New:** **Put back in Chrome** and **Put back in Safari** return a backup to the browser itself.
 - Light, dark or match your Mac.
-- **Updates itself:** when there's a new version, Backmarks asks when it opens. Click Update, keep working, then Close and reopen. No internet, no pop-up.
+- **Updates itself:** when there's a new version, Backmarks downloads it in the background, then shows a 30-second countdown before it closes and reopens: **Restart now** or **Later**. No internet, no pop-up.
 - **Clear library** to start over (a backup is made first; your browsers aren't touched).
 - Built-in user guide: click the **?**, then Open the user guide.
 
 ---
 
 ## Download and install
-1. **[Download Backmarks-Mac-0.30.0.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.30.0/Backmarks-Mac-0.30.0.dmg)**.
+1. **[Download Backmarks-Mac-0.31.2.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg)**.
 2. Open it and drag Backmarks into Applications.
 3. First open: macOS may say it can't check the app. Open System Settings > Privacy & Security and click **Open Anyway** (the START HERE FIRST file in the download explains).
 4. Click **Import bookmarks**.
