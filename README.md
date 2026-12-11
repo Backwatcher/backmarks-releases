@@ -6,7 +6,7 @@
   <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">‚¨áÔ∏è Download Backmarks for Mac</a></b> (free preview) ¬∑ Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> ¬∑ Windows coming soon
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
 </p>
 
 
@@ -46,7 +46,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ### 2. Sorted for you, automatically
 - Loose bookmarks (the ones not in a folder of yours) are sorted into topic folders: AI & Online Business, Banking & Money, Cars, Education & Learning, Email & Accounts, Entertainment, Food & Recipes, Government & Services, Health & Medical, Home & DIY, Insurance, Jobs & Work, News & Weather, Online Shopping, Photos & Design, Social Media, Software Licenses & Purchases, Tech & Software, Travel & Maps.
 - How it decides, in order: your own rules, about 400 well-known websites (subdomains included), the address itself (.gov, .edu, maps, mail...), Google searches judged by their search words, then the words in the name.
-- Every folder shows a **folder for each website** in it (Food & Recipes ‚Ä∫ allrecipes.com).
+- Every folder shows a **folder for each website** in it (Food & Recipes › allrecipes.com).
 - Anything it isn't sure about goes to **Needs review**, grouped by website, so nothing gets filed by guesswork.
 - **Your own folders stay yours.** What you filed stays filed, except links that don't belong in a folder named after one website, and websites you made a rule for.
 
@@ -82,7 +82,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ### 5. Duplicates
 - Your number of duplicates shows in big type on the first page.
-- A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking ‚Ä∫ Spaghetti, the extra goes to Dupes ‚Ä∫ allrecipes.
+- A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking › Spaghetti, the extra goes to Dupes › allrecipes.
 - **Re-check** rescans everything from scratch and tells you what changed.
 - Setting: don't bring in duplicates at all.
 
