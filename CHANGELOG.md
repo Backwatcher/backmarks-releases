@@ -2,7 +2,38 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-releases/releases). Newest first.
 
-## 0.30.0 (December 2026)
+## 0.31.2 (December 11, 2026)
+
+Includes everything made in 0.31.0 and 0.31.1, which weren't released.
+
+**New: Send to browsers**
+- Three ways to send your bookmarks back: put them in a Backmarks folder, add only what's missing, or replace everything.
+- Chrome, Replace everything: delete the old bookmarks in Chrome, and Backmarks does the rest. It closes Chrome, puts your bookmarks in with their original dates, opens Chrome again and checks them. Then click Save in Account to put them in your Google account.
+- Safari, Replace everything: a small panel in the corner shows one step at a time and moves on by itself. It asks first if you want the change on all your devices (iCloud) or only this Mac. If Safari has never used iCloud on this Mac, Backmarks does it all for you and keeps your Reading List.
+- Empty folders are sent too. A switch in Settings turns that off.
+- Only one Backmarks file per browser in Downloads. Older ones go to the Trash.
+- A Back button on every choice window.
+
+**New: backups**
+- Settings > Backups: Put back in Chrome and Put back in Safari return a backup to the browser itself. (Put back in Chrome is brand new: please tell us how it goes.)
+- Restore is now called Restore in Backmarks, so it's clear which is which.
+- A put-back file is named with its backup's date and time.
+
+**New: the rest**
+- Updates download by themselves in the background. A 30-second countdown shows before Backmarks restarts, with Restart now and Later.
+- New user guide for beginners, with pictures of where to click and a reminder to back up your browser first.
+
+**Fixed**
+- Safari keeps only one bookmark when several in a folder have the same name. Backmarks now numbers them, like "Recipes (2)", so none are lost.
+- If Chrome's bookmarks can't be read, Backmarks says so. It never takes that for "empty".
+- The steps no longer wait forever if a browser leaves something out. Backmarks tells you how many didn't arrive.
+
+**Good to know**
+- Bookmarks reach your phone and other devices through Google or Apple. They decide how fast; tens of thousands can take many hours.
+- A Google account holds at most 100,000 bookmarks.
+- After this update, macOS may ask for Full Disk Access again for Safari: turn Backmarks off and on in System Settings, and choose Later.
+
+## 0.30.0 (December 8, 2026)
 
 **New**
 - Free version: Buy now and Enter serial are at the top of every page.
