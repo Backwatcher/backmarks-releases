@@ -14,6 +14,17 @@
 
 https://github.com/user-attachments/assets/56e1a142-aeb7-4e3f-8d4f-e8761592f862
 
+<table>
+<tr>
+<td width="50%"><a href="images/health.png"><img src="images/health.png" alt="Health"></a></td>
+<td width="50%"><a href="images/history.png"><img src="images/history.png" alt="History"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="images/private-folders.png"><img src="images/private-folders.png" alt="Private folders"></a></td>
+<td width="50%"><a href="images/quick-find.png"><img src="images/quick-find.png" alt="Quick find"></a></td>
+</tr>
+</table>
+
 
 
 Backmarks brings the bookmarks and browsing history from your browsers into one library on your Mac. It sorts them into folders for you, finds the duplicates, lets you organize everything the way you want, and then **sends your organized bookmarks back to your browsers.**
@@ -154,8 +165,3 @@ Works on Macs with Apple chips and Intel chips, macOS 12 or newer. Windows comin
 
 ## Private by design
 No account. No cloud. Your bookmarks and history never leave your Mac. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.
-
-![Health](images/health.png)
-![History](images/history.png)
-![Private folders](images/private-folders.png)
-![Quick find](images/quick-find.png)
