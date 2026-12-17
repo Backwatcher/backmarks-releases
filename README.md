@@ -6,7 +6,7 @@
   <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows coming soon
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
 </p>
 
 
@@ -157,7 +157,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 The download also has the user guide and a video. **Already have an older Backmarks?** Download this one by hand once; after that it updates itself.
 
-Works on Macs with Apple chips and Intel chips, macOS 12 or newer. Windows coming soon.
+Works on Macs with Apple chips and Intel chips, macOS 12 or newer. Windows version now available.
 
 ## Free preview and full version
 - **Free preview**: import and sort your own bookmarks. You see your number of duplicates, your newest 50 bookmarks, two whole folders from your oldest bookmarks, and your newest 50 history visits. Send to browsers needs the full version.
