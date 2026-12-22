@@ -2,6 +2,21 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-releases/releases). Newest first.
 
+## 0.31.4 (December 21, 2026)
+
+**New**
+- Send feedback: a speech bubble at the top of the window opens a new email to us, with the version number in the subject. Nothing is sent until you send it yourself.
+- Updated user guide with new pictures.
+- Newer video in the download.
+
+**Fixed**
+- Re-scan no longer uses its own suggestions to put a link into a subfolder you locked.
+- Chrome, Replace everything: with a big library, the last step now says that Google can take days, or a few weeks, to copy it all to your account, and what to do meanwhile.
+
+**Good to know**
+- Includes 0.31.3, which wasn't released.
+- After this update, macOS may ask for Full Disk Access again for Safari: turn Backmarks off and on in System Settings, and choose Later.
+
 ## 0.31.2 (December 11, 2026)
 
 Includes everything made in 0.31.0 and 0.31.1, which weren't released.

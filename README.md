@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
 </p>
 
 
@@ -31,7 +31,7 @@ Backmarks brings the bookmarks and browsing history from your browsers into one 
 
 **Works with Safari, Chrome, Edge and Firefox. Other browsers coming soon.**
 
-**New in 0.31:** three ways to send your bookmarks back, step-by-step help for Chrome and Safari, put a backup back into the browser itself, and many fixes. **[Version history](CHANGELOG.md)**
+**New in 0.31:** three ways to send your bookmarks back, step-by-step help for Chrome and Safari, put a backup back into the browser itself, a **Send feedback** button, and many fixes. **[Version history](CHANGELOG.md)**
 
 I built it for myself. Feedback is welcome.
 
@@ -146,11 +146,12 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Updates itself:** when there's a new version, Backmarks downloads it in the background, then shows a 30-second countdown before it closes and reopens: **Restart now** or **Later**. No internet, no pop-up.
 - **Clear library** to start over (a backup is made first; your browsers aren't touched).
 - Built-in user guide: click the **?**, then Open the user guide.
+- **New:** **Send feedback**: the speech bubble at the top opens a new email to us. Nothing is sent until you send it.
 
 ---
 
 ## Download and install
-1. **[Download Backmarks-Mac-0.31.2.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.2/Backmarks-Mac-0.31.2.dmg)**.
+1. **[Download Backmarks-Mac-0.31.4.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg)**.
 2. Open it and drag Backmarks into Applications.
 3. First open: macOS may say it can't check the app. Open System Settings > Privacy & Security and click **Open Anyway** (the START HERE FIRST file in the download explains).
 4. Click **Import bookmarks**.
