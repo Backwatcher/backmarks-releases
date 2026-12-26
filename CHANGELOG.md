@@ -15,7 +15,7 @@ Every version stays on the [Releases page](https://github.com/Backwatcher/backma
 
 **Good to know**
 - Includes 0.31.3, which wasn't released.
-- After this update, macOS may ask for Full Disk Access again for Safari: turn Backmarks off and on in System Settings, and choose Later.
+- Safari: after this update, macOS may take away Backmarks' permission to read your Safari bookmarks. To give it back: open System Settings > Privacy & Security > Full Disk Access, turn Backmarks off, then on again. If macOS asks to Quit & Reopen, click Later. Backmarks carries on by itself.
 
 ## 0.31.2 (December 11, 2026)
 
@@ -46,7 +46,7 @@ Includes everything made in 0.31.0 and 0.31.1, which weren't released.
 **Good to know**
 - Bookmarks reach your phone and other devices through Google or Apple. They decide how fast; tens of thousands can take many hours.
 - A Google account holds at most 100,000 bookmarks.
-- After this update, macOS may ask for Full Disk Access again for Safari: turn Backmarks off and on in System Settings, and choose Later.
+- Safari: after this update, macOS may take away Backmarks' permission to read your Safari bookmarks. To give it back: open System Settings > Privacy & Security > Full Disk Access, turn Backmarks off, then on again. If macOS asks to Quit & Reopen, click Later. Backmarks carries on by itself.
 
 ## 0.30.0 (December 8, 2026)
 
