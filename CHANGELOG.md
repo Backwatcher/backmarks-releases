@@ -2,6 +2,16 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-releases/releases). Newest first.
 
+## 0.31.5 (December 26, 2026)
+
+**Fixed**
+- A folder that several browsers share is now listed once after the first Import. Libraries that already have the extra copies are cleaned up when you open them.
+- Cmd+K (Quick find) and Cmd+Z (Undo) keep working after you press Return in a text box. After a wrong folder password, you can type again right away.
+- Settings now says correctly how updates work: a new version downloads by itself, and Backmarks tells you before it restarts.
+
+**Good to know**
+- Safari: after this update, macOS may take away Backmarks' permission to read your Safari bookmarks. To give it back: open System Settings > Privacy & Security > Full Disk Access, turn Backmarks off, then on again. If macOS asks to Quit & Reopen, click Later. Backmarks carries on by itself.
+
 ## 0.31.4 (December 21, 2026)
 
 **New**

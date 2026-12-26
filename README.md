@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.5/Backmarks-Mac-0.31.5.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
+  <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.5/Backmarks-Mac-0.31.5.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
 </p>
 
 
@@ -151,7 +151,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Mac-0.31.4.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.4/Backmarks-Mac-0.31.4.dmg)**.
+1. **[Download Backmarks-Mac-0.31.5.dmg](https://github.com/Backwatcher/backmarks-releases/releases/download/v0.31.5/Backmarks-Mac-0.31.5.dmg)**.
 2. Open it and drag Backmarks into Applications.
 3. First open: macOS may say it can't check the app. Open System Settings > Privacy & Security and click **Open Anyway** (the START HERE FIRST file in the download explains).
 4. Click **Import bookmarks**.
