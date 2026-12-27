@@ -2,6 +2,28 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-releases/releases). Newest first.
 
+## 0.32.0 (December 26, 2026)
+
+**New**
+- Clean links: takes tracking junk (like `?utm_source=...` and `fbclid`) out of your links, and finds the extra copies it was hiding. It's in Bookmark health. You see how many first, and you can Undo.
+- Archive: for bookmarks you're done with but want to keep. Right-click a bookmark and choose Archive. It leaves your lists, search still finds it, and Put back from Archive returns it to its folder.
+- Search inside saved pages: the search box now also looks at the words inside pages you saved offline, and shows the piece of text it found.
+- Offline Copies: a new place in the left list with every page you saved. Click one to read your saved copy, even without internet.
+- Saved pages now look the way they do in your browser, with their pictures. A Dark switch on top starts the way your Backmarks looks.
+- Locked folders open with your fingerprint, on Macs with Touch ID. No password to choose, but you can still add one. The unlock page is clearer too.
+- What's new: after an update, a small window tells you what changed. It shows once.
+
+**Fixed**
+- Very long lists scroll smoothly. Before, a fast scroll through tens of thousands of bookmarks could freeze the app and use a lot of memory.
+- A locked folder inside another locked folder stays locked until you open it too.
+- Lists stay put when you scroll to the very top or bottom. Before, the first bookmark could end up partly hidden.
+- Control-click on a bookmark or a folder tile now opens its menu, like a right-click. Before, it opened the website or the folder.
+
+**Good to know**
+- Nothing changes in your links until you click Clean links yourself.
+- Send to browsers puts archived bookmarks in a folder called Archive.
+- Safari: after this update, macOS may take away Backmarks' permission to read your Safari bookmarks. To give it back: open System Settings > Privacy & Security > Full Disk Access, turn Backmarks off, then on again. If macOS asks to Quit & Reopen, click Later. Backmarks carries on by itself.
+
 ## 0.31.5 (December 26, 2026)
 
 **Fixed**
