@@ -2,6 +2,32 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-releases/releases). Newest first.
 
+## 0.35.0 (December 30, 2026)
+
+**New**
+- Calendar, in the list on the left: every day of a year as a small square, colored by how many bookmarks you added, or how many pages you visited. Click a day or a month to see everything in it, as a list or in folders.
+- Every bookmark and every visit in a list shows the time under its date, and lists are sorted by both. In History, click the Visited heading to turn the order around.
+- When Backmarks opens, it tells you if a browser you imported has new bookmarks. Yes imports them, No closes the box. If you moved bookmarks to another folder in the browser, it asks whether to move them in Backmarks too. You can turn this off in Settings.
+- Send to browsers shows what goes in before anything is sent: how many bookmarks and folders, and what's left out.
+- You can send your dupes too. Each one goes in a folder called Duplicates, inside the folder of the bookmark it's a copy of.
+- Send to browsers asks what to do with your locked folders: keep them in Backmarks, or send them as normal folders.
+- New dupes remember the folder they were in. Right-click one to put it back there.
+- Lock now asks how the folder should open: with Touch ID, or with a password you type.
+
+**Fixed**
+- Restoring the oldest of your backups works. Before, it could be removed just before it was needed.
+- If the settings file gets damaged, Backmarks brings back the last good copy and tells you. One damaged backup no longer hides the others.
+- Checking links can't get stuck on a page that never ends.
+- With several Chrome profiles, importing one no longer brings back bookmarks you deleted from another.
+- Search and sorting understand words in every alphabet.
+- Spreadsheets show letters like é and ñ right in Excel.
+- Reminders set for next month work on the last days of a month.
+
+**Good to know**
+- Includes 0.32.1 to 0.34.3, which weren't released.
+- The first time it opens, Backmarks only takes note of where your bookmarks are. It can tell you about moved ones from the next time on.
+- Safari: after this update, macOS may take away Backmarks' permission to read your Safari bookmarks. To give it back: open System Settings > Privacy & Security > Full Disk Access, turn Backmarks off, then on again. If macOS asks to Quit & Reopen, click Later. Backmarks carries on by itself.
+
 ## 0.32.0 (December 26, 2026)
 
 **New**
