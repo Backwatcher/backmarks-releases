@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.35.0/Backmarks-Mac-0.35.0.dmg"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Mac-Free%20to%20try-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Download Backmarks for Mac" width="420"></a>
+  <a href="https://backmarks.gumroad.com/l/backmarks"><img src="https://img.shields.io/badge/Buy%20Now-FFD60A?style=for-the-badge" alt="Buy Backmarks for Mac" width="118"></a>
 </p>
 <p align="center">
   <b><a href="https://github.com/Backwatcher/backmarks-releases/releases/download/v0.35.0/Backmarks-Mac-0.35.0.dmg">⬇️ Download Backmarks for Mac</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · Windows version now available
